@@ -4,7 +4,7 @@
 - I'm currently working on my DSA skills 📚
 
 ## Current Projects
-- [Personal Website](https://beeledev.github.io/Website/)
+- [Portfolio](https://beeledev.github.io/portfolio/)
 
 ## My Statistics
 ![](https://leetcard.jacoblin.cool/BLeDev?theme=catppuccinMocha&font=Noto%20Sans%20Buginese)
